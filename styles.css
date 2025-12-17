@@ -1,0 +1,80 @@
+
+    body {
+      background: #e6d9ef;
+      font-family: Arial, Helvetica, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* NAV */
+    .navbar-brand {
+      font-weight: 800;
+    }
+
+    /* HERO */
+    .hero {
+      background: #e6d9ef;
+      padding: 4rem 0;
+    }
+
+    .hero h1 {
+      font-weight: 800;
+    }
+
+    .highlight {
+      background: #000;
+      color: #9dff00;
+      display: inline-block;
+      padding: 0.3rem 0.6rem;
+      font-weight: bold;
+      border-radius: 6px;
+    }
+
+    /* SEARCH */
+    .search-box {
+      background: #f5f0fa;
+      padding: 1.5rem;
+      border-radius: 40px;
+    }
+
+    .search-box input {
+      background: transparent;
+    }
+
+    /* CARDS */
+    .museo-card {
+      height: 180px;
+      border-radius: 25px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .museo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .museo-card:hover {
+      transform: scale(1.01);
+    }
+
+
+    /* FOOTER */
+    footer {
+      background: #f7f3e8;
+      padding: 2rem 0;
+      margin-top: 4rem;
+    }
+
+    footer h6 {
+      font-weight: bold;
+    }
+
+    .social i {
+      font-size: 1.3rem;
+      margin-left: 12px;
+      cursor: pointer;
+    }
